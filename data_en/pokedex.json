@@ -20943,6 +20943,38 @@
     },
     "requiredItem": ""
   },
+  "Heatran-Mega": {
+    "showdown_id": "heatranmega",
+    "showdown_name": "Heatran-Mega",
+    "displayName": "Heatran(Mega)",
+    "num": 485,
+    "forme": "Mega",
+    "baseForme": "",
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "abilities": [
+      "Water Compaction"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 120,
+      "def": 106,
+      "spa": 175,
+      "spd": 141,
+      "spe": 67
+    },
+    "weight": 570,
+    "height": 2.8,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "Heatranite"
+  },
   "Regigigas": {
     "showdown_id": "regigigas",
     "showdown_name": "Regigigas",
@@ -41476,6 +41508,102 @@
       "F": 0.5
     },
     "requiredItem": ""
+  },
+  "Tatsugiri-Curly-Mega": {
+    "showdown_id": "tatsugiricurlymega",
+    "showdown_name": "Tatsugiri-Curly-Mega",
+    "displayName": "Tatsugiri(Curly-Mega)",
+    "num": 978,
+    "forme": "Curly-Mega",
+    "baseForme": "",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "abilities": [
+      "Special Order"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "weight": 24,
+    "height": 0.3,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "Tatsugirinite"
+  },
+  "Tatsugiri-Droopy-Mega": {
+    "showdown_id": "tatsugiridroopymega",
+    "showdown_name": "Tatsugiri-Droopy-Mega",
+    "displayName": "Tatsugiri(Droopy-Mega)",
+    "num": 978,
+    "forme": "Droopy-Mega",
+    "baseForme": "",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "abilities": [
+      "Special Order"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "weight": 24,
+    "height": 0.3,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "Tatsugirinite"
+  },
+  "Tatsugiri-Stretchy-Mega": {
+    "showdown_id": "tatsugiristretchymega",
+    "showdown_name": "Tatsugiri-Stretchy-Mega",
+    "displayName": "Tatsugiri(Stretchy-Mega)",
+    "num": 978,
+    "forme": "Stretchy-Mega",
+    "baseForme": "",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "abilities": [
+      "Special Order"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "weight": 24,
+    "height": 0.3,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "Tatsugirinite"
   },
   "Annihilape": {
     "showdown_id": "annihilape",

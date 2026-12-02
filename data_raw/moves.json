@@ -1753,96 +1753,6 @@
     },
     "contestType": "Clever"
   },
-  "conversion": {
-    "name": "Conversion",
-    "id": "conversion",
-    "fullname": "move: Conversion",
-    "effectType": "Move",
-    "exists": true,
-    "num": 160,
-    "gen": 1,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Normal",
-    "target": "self",
-    "basePower": 0,
-    "accuracy": true,
-    "critRatio": 1,
-    "baseMoveType": "Normal",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Status",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": true,
-    "pp": 20,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "snatch": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "zMove": {
-      "boost": {
-        "atk": 1,
-        "def": 1,
-        "spa": 1,
-        "spd": 1,
-        "spe": 1
-      }
-    },
-    "contestType": "Beautiful"
-  },
-  "conversion2": {
-    "name": "Conversion 2",
-    "id": "conversion2",
-    "fullname": "move: Conversion 2",
-    "effectType": "Move",
-    "exists": true,
-    "num": 176,
-    "gen": 2,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Normal",
-    "target": "normal",
-    "basePower": 0,
-    "accuracy": true,
-    "critRatio": 1,
-    "baseMoveType": "Normal",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Status",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": true,
-    "pp": 20,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "bypasssub": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "zMove": {
-      "effect": "heal"
-    },
-    "contestType": "Beautiful"
-  },
   "corrosivegas": {
     "name": "Corrosive Gas",
     "id": "corrosivegas",
@@ -1992,53 +1902,6 @@
       "basePower": 140
     },
     "contestType": "Cool"
-  },
-  "crushgrip": {
-    "name": "Crush Grip",
-    "id": "crushgrip",
-    "fullname": "move: Crush Grip",
-    "effectType": "Move",
-    "exists": true,
-    "num": 462,
-    "gen": 4,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Normal",
-    "target": "normal",
-    "basePower": 0,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Normal",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Physical",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 5,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "contact": 1,
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "zMove": {
-      "basePower": 190
-    },
-    "maxMove": {
-      "basePower": 140
-    },
-    "contestType": "Tough"
   },
   "curse": {
     "name": "Curse",
@@ -2488,41 +2351,6 @@
     },
     "contestType": "Cute"
   },
-  "doodle": {
-    "name": "Doodle",
-    "id": "doodle",
-    "fullname": "move: Doodle",
-    "effectType": "Move",
-    "exists": true,
-    "num": 867,
-    "gen": 9,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Normal",
-    "target": "adjacentFoe",
-    "basePower": 0,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Normal",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Status",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": true,
-    "pp": 10,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {},
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false
-  },
   "doomdesire": {
     "name": "Doom Desire",
     "id": "doomdesire",
@@ -2862,50 +2690,6 @@
       "basePower": 160
     },
     "contestType": "Cool"
-  },
-  "dragonenergy": {
-    "name": "Dragon Energy",
-    "id": "dragonenergy",
-    "fullname": "move: Dragon Energy",
-    "effectType": "Move",
-    "exists": true,
-    "num": 820,
-    "gen": 8,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Dragon",
-    "target": "allAdjacentFoes",
-    "basePower": 150,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Dragon",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 5,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 150
-    },
-    "zMove": {
-      "basePower": 200
-    }
   },
   "dragonhammer": {
     "name": "Dragon Hammer",
@@ -4245,6 +4029,53 @@
     "zMove": {
       "basePower": 175
     }
+  },
+  "frostbreath": {
+    "name": "Frost Breath",
+    "id": "frostbreath",
+    "fullname": "move: Frost Breath",
+    "effectType": "Move",
+    "exists": true,
+    "num": 524,
+    "gen": 5,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Ice",
+    "target": "normal",
+    "basePower": 60,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Ice",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 10,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 110
+    },
+    "zMove": {
+      "basePower": 120
+    },
+    "willCrit": true,
+    "contestType": "Beautiful"
   },
   "furyattack": {
     "name": "Fury Attack",
@@ -6261,66 +6092,6 @@
     "condition": {},
     "contestType": "Beautiful"
   },
-  "lusterpurge": {
-    "name": "Luster Purge",
-    "id": "lusterpurge",
-    "fullname": "move: Luster Purge",
-    "effectType": "Move",
-    "exists": true,
-    "num": 295,
-    "gen": 3,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Psychic",
-    "target": "normal",
-    "basePower": 95,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Psychic",
-    "secondary": {
-      "chance": 50,
-      "boosts": {
-        "spd": -1
-      }
-    },
-    "secondaries": [
-      {
-        "chance": 50,
-        "boosts": {
-          "spd": -1
-        }
-      }
-    ],
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 5,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 175
-    },
-    "contestType": "Clever"
-  },
   "magicalleaf": {
     "name": "Magical Leaf",
     "id": "magicalleaf",
@@ -6427,53 +6198,6 @@
     "zMove": {
       "basePower": 180
     }
-  },
-  "magmastorm": {
-    "name": "Magma Storm",
-    "id": "magmastorm",
-    "fullname": "move: Magma Storm",
-    "effectType": "Move",
-    "exists": true,
-    "num": 463,
-    "gen": 4,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Fire",
-    "target": "normal",
-    "basePower": 100,
-    "accuracy": 75,
-    "critRatio": 1,
-    "baseMoveType": "Fire",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 5,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "volatileStatus": "partiallytrapped",
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 180
-    },
-    "contestType": "Tough"
   },
   "makeitrain": {
     "name": "Make It Rain",
@@ -6744,6 +6468,58 @@
       "basePower": 100
     },
     "contestType": "Cool"
+  },
+  "metalsound": {
+    "name": "Metal Sound",
+    "id": "metalsound",
+    "fullname": "move: Metal Sound",
+    "effectType": "Move",
+    "exists": true,
+    "num": 319,
+    "gen": 3,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Steel",
+    "target": "normal",
+    "basePower": 0,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Steel",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Status",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": true,
+    "pp": 20,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "reflectable": 1,
+      "mirror": 1,
+      "sound": 1,
+      "bypasssub": 1,
+      "allyanim": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "boosts": {
+      "spd": -2
+    },
+    "zMove": {
+      "boost": {
+        "spa": 1
+      }
+    },
+    "contestType": "Clever"
   },
   "meteorassault": {
     "name": "Meteor Assault",
@@ -7029,67 +6805,6 @@
       "effect": "heal"
     },
     "contestType": "Beautiful"
-  },
-  "mistball": {
-    "name": "Mist Ball",
-    "id": "mistball",
-    "fullname": "move: Mist Ball",
-    "effectType": "Move",
-    "exists": true,
-    "num": 296,
-    "gen": 3,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Psychic",
-    "target": "normal",
-    "basePower": 95,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Psychic",
-    "secondary": {
-      "chance": 50,
-      "boosts": {
-        "spa": -1
-      }
-    },
-    "secondaries": [
-      {
-        "chance": 50,
-        "boosts": {
-          "spa": -1
-        }
-      }
-    ],
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 5,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1,
-      "bullet": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 175
-    },
-    "contestType": "Clever"
   },
   "moonblast": {
     "name": "Moonblast",
@@ -7662,49 +7377,6 @@
     "volatileStatus": "octolock",
     "condition": {
       "onResidualOrder": 14
-    }
-  },
-  "orderup": {
-    "name": "Order Up",
-    "id": "orderup",
-    "fullname": "move: Order Up",
-    "effectType": "Move",
-    "exists": true,
-    "num": 856,
-    "gen": 9,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Dragon",
-    "target": "normal",
-    "basePower": 80,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Dragon",
-    "hasSheerForceBoost": true,
-    "priority": 0,
-    "category": "Physical",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 10,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 160
     }
   },
   "originpulse": {
@@ -9056,6 +8728,62 @@
     },
     "contestType": "Tough"
   },
+  "rockslide": {
+    "name": "Rock Slide",
+    "id": "rockslide",
+    "fullname": "move: Rock Slide",
+    "effectType": "Move",
+    "exists": true,
+    "num": 157,
+    "gen": 1,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Rock",
+    "target": "allAdjacentFoes",
+    "basePower": 75,
+    "accuracy": 95,
+    "critRatio": 1,
+    "baseMoveType": "Rock",
+    "secondary": {
+      "chance": 20,
+      "volatileStatus": "flinch"
+    },
+    "secondaries": [
+      {
+        "chance": 20,
+        "volatileStatus": "flinch"
+      }
+    ],
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Physical",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 10,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 140
+    },
+    "contestType": "Tough"
+  },
   "rockthrow": {
     "name": "Rock Throw",
     "id": "rockthrow",
@@ -9511,6 +9239,58 @@
       "basePower": 100
     },
     "contestType": "Tough"
+  },
+  "screech": {
+    "name": "Screech",
+    "id": "screech",
+    "fullname": "move: Screech",
+    "effectType": "Move",
+    "exists": true,
+    "num": 103,
+    "gen": 1,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Normal",
+    "target": "normal",
+    "basePower": 0,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Normal",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Status",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": true,
+    "pp": 20,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "reflectable": 1,
+      "mirror": 1,
+      "sound": 1,
+      "bypasssub": 1,
+      "allyanim": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "boosts": {
+      "def": -2
+    },
+    "zMove": {
+      "boost": {
+        "atk": 1
+      }
+    },
+    "contestType": "Clever"
   },
   "secretsword": {
     "name": "Secret Sword",
@@ -10762,6 +10542,71 @@
     "thawsTarget": true,
     "contestType": "Beautiful"
   },
+  "steelwing": {
+    "name": "Steel Wing",
+    "id": "steelwing",
+    "fullname": "move: Steel Wing",
+    "effectType": "Move",
+    "exists": true,
+    "num": 211,
+    "gen": 2,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Steel",
+    "target": "normal",
+    "basePower": 70,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Steel",
+    "secondary": {
+      "chance": 10,
+      "self": {
+        "boosts": {
+          "def": 1
+        }
+      }
+    },
+    "secondaries": [
+      {
+        "chance": 10,
+        "self": {
+          "boosts": {
+            "def": 1
+          }
+        }
+      }
+    ],
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Physical",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 20,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "contact": 1,
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 120
+    },
+    "zMove": {
+      "basePower": 140
+    },
+    "contestType": "Cool"
+  },
   "stomp": {
     "name": "Stomp",
     "id": "stomp",
@@ -11764,51 +11609,6 @@
     },
     "zMove": {
       "basePower": 190
-    }
-  },
-  "thundercage": {
-    "name": "Thunder Cage",
-    "id": "thundercage",
-    "fullname": "move: Thunder Cage",
-    "effectType": "Move",
-    "exists": true,
-    "num": 819,
-    "gen": 8,
-    "isNonstandard": "Past",
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Electric",
-    "target": "normal",
-    "basePower": 80,
-    "accuracy": 90,
-    "critRatio": 1,
-    "baseMoveType": "Electric",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 15,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "volatileStatus": "partiallytrapped",
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 160
     }
   },
   "thunderclap": {
@@ -17937,6 +17737,96 @@
     },
     "contestType": "Cool"
   },
+  "conversion": {
+    "name": "Conversion",
+    "id": "conversion",
+    "fullname": "move: Conversion",
+    "effectType": "Move",
+    "exists": true,
+    "num": 160,
+    "gen": 1,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Normal",
+    "target": "self",
+    "basePower": 0,
+    "accuracy": true,
+    "critRatio": 1,
+    "baseMoveType": "Normal",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Status",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": true,
+    "pp": 20,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "snatch": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "zMove": {
+      "boost": {
+        "atk": 1,
+        "def": 1,
+        "spa": 1,
+        "spd": 1,
+        "spe": 1
+      }
+    },
+    "contestType": "Beautiful"
+  },
+  "conversion2": {
+    "name": "Conversion 2",
+    "id": "conversion2",
+    "fullname": "move: Conversion 2",
+    "effectType": "Move",
+    "exists": true,
+    "num": 176,
+    "gen": 2,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Normal",
+    "target": "normal",
+    "basePower": 0,
+    "accuracy": true,
+    "critRatio": 1,
+    "baseMoveType": "Normal",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Status",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": true,
+    "pp": 20,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "bypasssub": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "zMove": {
+      "effect": "heal"
+    },
+    "contestType": "Beautiful"
+  },
   "copycat": {
     "name": "Copycat",
     "id": "copycat",
@@ -18565,6 +18455,53 @@
     },
     "contestType": "Tough"
   },
+  "crushgrip": {
+    "name": "Crush Grip",
+    "id": "crushgrip",
+    "fullname": "move: Crush Grip",
+    "effectType": "Move",
+    "exists": true,
+    "num": 462,
+    "gen": 4,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Normal",
+    "target": "normal",
+    "basePower": 0,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Normal",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Physical",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 5,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "contact": 1,
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "zMove": {
+      "basePower": 190
+    },
+    "maxMove": {
+      "basePower": 140
+    },
+    "contestType": "Tough"
+  },
   "darkestlariat": {
     "name": "Darkest Lariat",
     "id": "darkestlariat",
@@ -19163,6 +19100,41 @@
     },
     "contestType": "Cute"
   },
+  "doodle": {
+    "name": "Doodle",
+    "id": "doodle",
+    "fullname": "move: Doodle",
+    "effectType": "Move",
+    "exists": true,
+    "num": 867,
+    "gen": 9,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Normal",
+    "target": "adjacentFoe",
+    "basePower": 0,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Normal",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Status",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": true,
+    "pp": 10,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {},
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false
+  },
   "doubleedge": {
     "name": "Double-Edge",
     "id": "doubleedge",
@@ -19560,6 +19532,50 @@
     "smartTarget": true,
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "dragonenergy": {
+    "name": "Dragon Energy",
+    "id": "dragonenergy",
+    "fullname": "move: Dragon Energy",
+    "effectType": "Move",
+    "exists": true,
+    "num": 820,
+    "gen": 8,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Dragon",
+    "target": "allAdjacentFoes",
+    "basePower": 150,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Dragon",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 5,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 150
+    },
+    "zMove": {
+      "basePower": 200
     }
   },
   "dragonpulse": {
@@ -23227,53 +23243,6 @@
       "volatileStatus": "mustrecharge"
     },
     "contestType": "Cool"
-  },
-  "frostbreath": {
-    "name": "Frost Breath",
-    "id": "frostbreath",
-    "fullname": "move: Frost Breath",
-    "effectType": "Move",
-    "exists": true,
-    "num": 524,
-    "gen": 5,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Ice",
-    "target": "normal",
-    "basePower": 60,
-    "accuracy": 90,
-    "critRatio": 1,
-    "baseMoveType": "Ice",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Special",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 10,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 110
-    },
-    "zMove": {
-      "basePower": 120
-    },
-    "willCrit": true,
-    "contestType": "Beautiful"
   },
   "frustration": {
     "name": "Frustration",
@@ -29773,6 +29742,66 @@
     },
     "contestType": "Cute"
   },
+  "lusterpurge": {
+    "name": "Luster Purge",
+    "id": "lusterpurge",
+    "fullname": "move: Luster Purge",
+    "effectType": "Move",
+    "exists": true,
+    "num": 295,
+    "gen": 3,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Psychic",
+    "target": "normal",
+    "basePower": 95,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Psychic",
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spd": -1
+      }
+    },
+    "secondaries": [
+      {
+        "chance": 50,
+        "boosts": {
+          "spd": -1
+        }
+      }
+    ],
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 5,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 175
+    },
+    "contestType": "Clever"
+  },
   "machpunch": {
     "name": "Mach Punch",
     "id": "machpunch",
@@ -29960,6 +29989,53 @@
       }
     },
     "contestType": "Clever"
+  },
+  "magmastorm": {
+    "name": "Magma Storm",
+    "id": "magmastorm",
+    "fullname": "move: Magma Storm",
+    "effectType": "Move",
+    "exists": true,
+    "num": 463,
+    "gen": 4,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Fire",
+    "target": "normal",
+    "basePower": 100,
+    "accuracy": 75,
+    "critRatio": 1,
+    "baseMoveType": "Fire",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 5,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "volatileStatus": "partiallytrapped",
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 180
+    },
+    "contestType": "Tough"
   },
   "magnetbomb": {
     "name": "Magnet Bomb",
@@ -31445,58 +31521,6 @@
     },
     "contestType": "Cool"
   },
-  "metalsound": {
-    "name": "Metal Sound",
-    "id": "metalsound",
-    "fullname": "move: Metal Sound",
-    "effectType": "Move",
-    "exists": true,
-    "num": 319,
-    "gen": 3,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Steel",
-    "target": "normal",
-    "basePower": 0,
-    "accuracy": 85,
-    "critRatio": 1,
-    "baseMoveType": "Steel",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Status",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": true,
-    "pp": 20,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "reflectable": 1,
-      "mirror": 1,
-      "sound": 1,
-      "bypasssub": 1,
-      "allyanim": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "boosts": {
-      "spd": -2
-    },
-    "zMove": {
-      "boost": {
-        "spa": 1
-      }
-    },
-    "contestType": "Clever"
-  },
   "meteorbeam": {
     "name": "Meteor Beam",
     "id": "meteorbeam",
@@ -31959,6 +31983,67 @@
       "basePower": 120
     },
     "contestType": "Beautiful"
+  },
+  "mistball": {
+    "name": "Mist Ball",
+    "id": "mistball",
+    "fullname": "move: Mist Ball",
+    "effectType": "Move",
+    "exists": true,
+    "num": 296,
+    "gen": 3,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Psychic",
+    "target": "normal",
+    "basePower": 95,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Psychic",
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spa": -1
+      }
+    },
+    "secondaries": [
+      {
+        "chance": 50,
+        "boosts": {
+          "spa": -1
+        }
+      }
+    ],
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 5,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1,
+      "metronome": 1,
+      "bullet": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 175
+    },
+    "contestType": "Clever"
   },
   "mistyexplosion": {
     "name": "Misty Explosion",
@@ -33354,6 +33439,49 @@
       "basePower": 120
     },
     "contestType": "Beautiful"
+  },
+  "orderup": {
+    "name": "Order Up",
+    "id": "orderup",
+    "fullname": "move: Order Up",
+    "effectType": "Move",
+    "exists": true,
+    "num": 856,
+    "gen": 9,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Dragon",
+    "target": "normal",
+    "basePower": 80,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Dragon",
+    "hasSheerForceBoost": true,
+    "priority": 0,
+    "category": "Physical",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 10,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 160
+    }
   },
   "outrage": {
     "name": "Outrage",
@@ -36902,62 +37030,6 @@
     },
     "contestType": "Tough"
   },
-  "rockslide": {
-    "name": "Rock Slide",
-    "id": "rockslide",
-    "fullname": "move: Rock Slide",
-    "effectType": "Move",
-    "exists": true,
-    "num": 157,
-    "gen": 1,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Rock",
-    "target": "allAdjacentFoes",
-    "basePower": 75,
-    "accuracy": 90,
-    "critRatio": 1,
-    "baseMoveType": "Rock",
-    "secondary": {
-      "chance": 30,
-      "volatileStatus": "flinch"
-    },
-    "secondaries": [
-      {
-        "chance": 30,
-        "volatileStatus": "flinch"
-      }
-    ],
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Physical",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 10,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 140
-    },
-    "contestType": "Tough"
-  },
   "rocktomb": {
     "name": "Rock Tomb",
     "id": "rocktomb",
@@ -37769,58 +37841,6 @@
       "basePower": 140
     },
     "thawsTarget": true
-  },
-  "screech": {
-    "name": "Screech",
-    "id": "screech",
-    "fullname": "move: Screech",
-    "effectType": "Move",
-    "exists": true,
-    "num": 103,
-    "gen": 1,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Normal",
-    "target": "normal",
-    "basePower": 0,
-    "accuracy": 85,
-    "critRatio": 1,
-    "baseMoveType": "Normal",
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Status",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": true,
-    "pp": 20,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1,
-      "reflectable": 1,
-      "mirror": 1,
-      "sound": 1,
-      "bypasssub": 1,
-      "allyanim": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "boosts": {
-      "def": -2
-    },
-    "zMove": {
-      "boost": {
-        "atk": 1
-      }
-    },
-    "contestType": "Clever"
   },
   "searingshot": {
     "name": "Searing Shot",
@@ -41123,71 +41143,6 @@
       "basePower": 195
     }
   },
-  "steelwing": {
-    "name": "Steel Wing",
-    "id": "steelwing",
-    "fullname": "move: Steel Wing",
-    "effectType": "Move",
-    "exists": true,
-    "num": 211,
-    "gen": 2,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Steel",
-    "target": "normal",
-    "basePower": 70,
-    "accuracy": 90,
-    "critRatio": 1,
-    "baseMoveType": "Steel",
-    "secondary": {
-      "chance": 10,
-      "self": {
-        "boosts": {
-          "def": 1
-        }
-      }
-    },
-    "secondaries": [
-      {
-        "chance": 10,
-        "self": {
-          "boosts": {
-            "def": 1
-          }
-        }
-      }
-    ],
-    "hasSheerForceBoost": false,
-    "priority": 0,
-    "category": "Physical",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 20,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "contact": 1,
-      "protect": 1,
-      "mirror": 1,
-      "metronome": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 120
-    },
-    "zMove": {
-      "basePower": 140
-    },
-    "contestType": "Cool"
-  },
   "stickyweb": {
     "name": "Sticky Web",
     "id": "stickyweb",
@@ -43439,6 +43394,51 @@
       "basePower": 175
     },
     "contestType": "Cool"
+  },
+  "thundercage": {
+    "name": "Thunder Cage",
+    "id": "thundercage",
+    "fullname": "move: Thunder Cage",
+    "effectType": "Move",
+    "exists": true,
+    "num": 819,
+    "gen": 8,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Electric",
+    "target": "normal",
+    "basePower": 80,
+    "accuracy": 90,
+    "critRatio": 1,
+    "baseMoveType": "Electric",
+    "hasSheerForceBoost": false,
+    "priority": 0,
+    "category": "Special",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 15,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1,
+      "mirror": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "volatileStatus": "partiallytrapped",
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 160
+    }
   },
   "thunderfang": {
     "name": "Thunder Fang",

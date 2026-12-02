@@ -628,6 +628,34 @@
       "basePower": 120
     }
   },
+  "こおりのいぶき": {
+    "showdown_id": "frostbreath",
+    "showdown_name": "Frost Breath",
+    "num": 524,
+    "type": "こおり",
+    "category": "Special",
+    "pp": 12,
+    "power": 60,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 120
+    },
+    "maxMove": {
+      "basePower": 110
+    }
+  },
   "Gのちから": {
     "showdown_id": "gravapple",
     "showdown_name": "Grav Apple",
@@ -876,6 +904,38 @@
     "maxMove": {
       "basePower": 140
     }
+  },
+  "きんぞくおん": {
+    "showdown_id": "metalsound",
+    "showdown_name": "Metal Sound",
+    "num": 319,
+    "type": "はがね",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "allyanim",
+      "bypasssub",
+      "metronome",
+      "mirror",
+      "protect",
+      "reflectable",
+      "sound"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "spa": 1
+      }
+    },
+    "maxMove": null
   },
   "スターアサルト": {
     "showdown_id": "meteorassault",
@@ -1198,6 +1258,34 @@
       "basePower": 100
     }
   },
+  "いわなだれ": {
+    "showdown_id": "rockslide",
+    "showdown_name": "Rock Slide",
+    "num": 157,
+    "type": "いわ",
+    "category": "Physical",
+    "pp": 12,
+    "power": 75,
+    "accuracy": 95,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "allAdjacentFoes",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 140
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
   "しおづけ": {
     "showdown_id": "saltcure",
     "showdown_name": "Salt Cure",
@@ -1248,6 +1336,38 @@
     "zMove": {
       "boost": {
         "spe": 1
+      }
+    },
+    "maxMove": null
+  },
+  "いやなおと": {
+    "showdown_id": "screech",
+    "showdown_name": "Screech",
+    "num": 103,
+    "type": "ノーマル",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "allyanim",
+      "bypasssub",
+      "metronome",
+      "mirror",
+      "protect",
+      "reflectable",
+      "sound"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "atk": 1
       }
     },
     "maxMove": null
@@ -1441,6 +1561,35 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "はがねのつばさ": {
+    "showdown_id": "steelwing",
+    "showdown_name": "Steel Wing",
+    "num": 211,
+    "type": "はがね",
+    "category": "Physical",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "contact",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 140
+    },
+    "maxMove": {
+      "basePower": 120
     }
   },
   "やまあらし": {
@@ -3687,6 +3836,62 @@
     },
     "maxMove": null
   },
+  "テクスチャー": {
+    "showdown_id": "conversion",
+    "showdown_name": "Conversion",
+    "num": 160,
+    "type": "ノーマル",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": null,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "self",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "snatch"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "atk": 1,
+        "def": 1,
+        "spa": 1,
+        "spd": 1,
+        "spe": 1
+      }
+    },
+    "maxMove": null
+  },
+  "テクスチャー2": {
+    "showdown_id": "conversion2",
+    "showdown_name": "Conversion 2",
+    "num": 176,
+    "type": "ノーマル",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": null,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "bypasssub",
+      "metronome"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "effect": "heal"
+    },
+    "maxMove": null
+  },
   "まねっこ": {
     "showdown_id": "copycat",
     "showdown_name": "Copycat",
@@ -3969,6 +4174,35 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "にぎりつぶす": {
+    "showdown_id": "crushgrip",
+    "showdown_name": "Crush Grip",
+    "num": 462,
+    "type": "ノーマル",
+    "category": "Physical",
+    "pp": 8,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "contact",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 190
+    },
+    "maxMove": {
+      "basePower": 140
     }
   },
   "DDラリアット": {
@@ -4260,6 +4494,26 @@
       "basePower": 130
     }
   },
+  "うつしえ": {
+    "showdown_id": "doodle",
+    "showdown_name": "Doodle",
+    "num": 867,
+    "type": "ノーマル",
+    "category": "Status",
+    "pp": 12,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "adjacentFoe",
+    "multihit": [],
+    "flags": [],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": null,
+    "maxMove": null
+  },
   "すてみタックル": {
     "showdown_id": "doubleedge",
     "showdown_name": "Double-Edge",
@@ -4430,6 +4684,33 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "ドラゴンエナジー": {
+    "showdown_id": "dragonenergy",
+    "showdown_name": "Dragon Energy",
+    "num": 820,
+    "type": "ドラゴン",
+    "category": "Special",
+    "pp": 8,
+    "power": 150,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "allAdjacentFoes",
+    "multihit": [],
+    "flags": [
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 200
+    },
+    "maxMove": {
+      "basePower": 150
     }
   },
   "りゅうのはどう": {
@@ -6157,34 +6438,6 @@
     },
     "maxMove": {
       "basePower": 150
-    }
-  },
-  "こおりのいぶき": {
-    "showdown_id": "frostbreath",
-    "showdown_name": "Frost Breath",
-    "num": 524,
-    "type": "こおり",
-    "category": "Special",
-    "pp": 12,
-    "power": 60,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 120
-    },
-    "maxMove": {
-      "basePower": 110
     }
   },
   "みらいよち": {
@@ -8313,6 +8566,34 @@
       "basePower": 130
     }
   },
+  "ラスターパージ": {
+    "showdown_id": "lusterpurge",
+    "showdown_name": "Luster Purge",
+    "num": 295,
+    "type": "エスパー",
+    "category": "Special",
+    "pp": 8,
+    "power": 95,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
   "マッハパンチ": {
     "showdown_id": "machpunch",
     "showdown_name": "Mach Punch",
@@ -8396,6 +8677,34 @@
       }
     },
     "maxMove": null
+  },
+  "マグマストーム": {
+    "showdown_id": "magmastorm",
+    "showdown_name": "Magma Storm",
+    "num": 463,
+    "type": "ほのお",
+    "category": "Special",
+    "pp": 8,
+    "power": 100,
+    "accuracy": 75,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 180
+    },
+    "maxMove": {
+      "basePower": 130
+    }
   },
   "じばそうさ": {
     "showdown_id": "magneticflux",
@@ -8625,38 +8934,6 @@
       "basePower": 100
     }
   },
-  "きんぞくおん": {
-    "showdown_id": "metalsound",
-    "showdown_name": "Metal Sound",
-    "num": 319,
-    "type": "はがね",
-    "category": "Status",
-    "pp": 20,
-    "power": null,
-    "accuracy": 85,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "allyanim",
-      "bypasssub",
-      "metronome",
-      "mirror",
-      "protect",
-      "reflectable",
-      "sound"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "boost": {
-        "spa": 1
-      }
-    },
-    "maxMove": null
-  },
   "メテオビーム": {
     "showdown_id": "meteorbeam",
     "showdown_name": "Meteor Beam",
@@ -8767,6 +9044,35 @@
     },
     "maxMove": {
       "basePower": 100
+    }
+  },
+  "ミストボール": {
+    "showdown_id": "mistball",
+    "showdown_name": "Mist Ball",
+    "num": 296,
+    "type": "エスパー",
+    "category": "Special",
+    "pp": 8,
+    "power": 95,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "bullet",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
     }
   },
   "ミストバースト": {
@@ -9129,6 +9435,32 @@
     },
     "maxMove": {
       "basePower": 90
+    }
+  },
+  "いっちょうあがり": {
+    "showdown_id": "orderup",
+    "showdown_name": "Order Up",
+    "num": 856,
+    "type": "ドラゴン",
+    "category": "Physical",
+    "pp": 12,
+    "power": 80,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 160
+    },
+    "maxMove": {
+      "basePower": 130
     }
   },
   "げきりん": {
@@ -10756,34 +11088,6 @@
     },
     "maxMove": null
   },
-  "いわなだれ": {
-    "showdown_id": "rockslide",
-    "showdown_name": "Rock Slide",
-    "num": 157,
-    "type": "いわ",
-    "category": "Physical",
-    "pp": 12,
-    "power": 75,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "allAdjacentFoes",
-    "multihit": [],
-    "flags": [
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 140
-    },
-    "maxMove": {
-      "basePower": 130
-    }
-  },
   "がんせきふうじ": {
     "showdown_id": "rocktomb",
     "showdown_name": "Rock Tomb",
@@ -11129,38 +11433,6 @@
     "maxMove": {
       "basePower": 120
     }
-  },
-  "いやなおと": {
-    "showdown_id": "screech",
-    "showdown_name": "Screech",
-    "num": 103,
-    "type": "ノーマル",
-    "category": "Status",
-    "pp": 20,
-    "power": null,
-    "accuracy": 85,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "allyanim",
-      "bypasssub",
-      "metronome",
-      "mirror",
-      "protect",
-      "reflectable",
-      "sound"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "boost": {
-        "atk": 1
-      }
-    },
-    "maxMove": null
   },
   "タネばくだん": {
     "showdown_id": "seedbomb",
@@ -12327,35 +12599,6 @@
       "basePower": 140
     }
   },
-  "はがねのつばさ": {
-    "showdown_id": "steelwing",
-    "showdown_name": "Steel Wing",
-    "num": 211,
-    "type": "はがね",
-    "category": "Physical",
-    "pp": 20,
-    "power": 70,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "contact",
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 140
-    },
-    "maxMove": {
-      "basePower": 120
-    }
-  },
   "ねばねばネット": {
     "showdown_id": "stickyweb",
     "showdown_name": "Sticky Web",
@@ -13400,6 +13643,33 @@
     "isMax": false,
     "zMove": {
       "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
+  "サンダープリズン": {
+    "showdown_id": "thundercage",
+    "showdown_name": "Thunder Cage",
+    "num": 819,
+    "type": "でんき",
+    "category": "Special",
+    "pp": 16,
+    "power": 80,
+    "accuracy": 90,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 160
     },
     "maxMove": {
       "basePower": 130

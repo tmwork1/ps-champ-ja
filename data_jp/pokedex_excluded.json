@@ -1,4 +1,103 @@
 {
+  "heatranmega": {
+    "showdown_id": "heatranmega",
+    "showdown_name": "Heatran-Mega",
+    "num": 485,
+    "forme": "Mega",
+    "baseForme": "",
+    "types": [
+      "ほのお",
+      "はがね"
+    ],
+    "abilities": [
+      "みずがため"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 120,
+      "def": 106,
+      "spa": 175,
+      "spd": 141,
+      "spe": 67
+    },
+    "weight": 570,
+    "height": 2.8,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "ヒードラナイト",
+    "name": "ヒードラン",
+    "reason": "和名\"ヒードラン\"が既存エントリ(showdown_id=heatran)と重複"
+  },
+  "tatsugiridroopymega": {
+    "showdown_id": "tatsugiridroopymega",
+    "showdown_name": "Tatsugiri-Droopy-Mega",
+    "num": 978,
+    "forme": "Droopy-Mega",
+    "baseForme": "",
+    "types": [
+      "ドラゴン",
+      "みず"
+    ],
+    "abilities": [
+      "Special Order"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "weight": 24,
+    "height": 0.3,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "シャリタツナイト",
+    "name": "シャリタツ",
+    "reason": "和名\"シャリタツ\"が既存エントリ(showdown_id=tatsugiricurlymega)と重複"
+  },
+  "tatsugiristretchymega": {
+    "showdown_id": "tatsugiristretchymega",
+    "showdown_name": "Tatsugiri-Stretchy-Mega",
+    "num": 978,
+    "forme": "Stretchy-Mega",
+    "baseForme": "",
+    "types": [
+      "ドラゴン",
+      "みず"
+    ],
+    "abilities": [
+      "Special Order"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "weight": 24,
+    "height": 0.3,
+    "prevo": "",
+    "evos": [],
+    "genderRatio": {
+      "M": 0.5,
+      "F": 0.5
+    },
+    "requiredItem": "シャリタツナイト",
+    "name": "シャリタツ",
+    "reason": "和名\"シャリタツ\"が既存エントリ(showdown_id=tatsugiricurlymega)と重複"
+  },
   "raticatealolatotem": {
     "showdown_id": "raticatealolatotem",
     "showdown_name": "Raticate-Alola-Totem",

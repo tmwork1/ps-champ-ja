@@ -628,6 +628,34 @@
       "basePower": 120
     }
   },
+  "frostbreath": {
+    "showdown_id": "frostbreath",
+    "showdown_name": "Frost Breath",
+    "num": 524,
+    "type": "Ice",
+    "category": "Special",
+    "pp": 12,
+    "power": 60,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 120
+    },
+    "maxMove": {
+      "basePower": 110
+    }
+  },
   "gravapple": {
     "showdown_id": "gravapple",
     "showdown_name": "Grav Apple",
@@ -876,6 +904,38 @@
     "maxMove": {
       "basePower": 140
     }
+  },
+  "metalsound": {
+    "showdown_id": "metalsound",
+    "showdown_name": "Metal Sound",
+    "num": 319,
+    "type": "Steel",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "allyanim",
+      "bypasssub",
+      "metronome",
+      "mirror",
+      "protect",
+      "reflectable",
+      "sound"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "spa": 1
+      }
+    },
+    "maxMove": null
   },
   "meteorassault": {
     "showdown_id": "meteorassault",
@@ -1198,6 +1258,34 @@
       "basePower": 100
     }
   },
+  "rockslide": {
+    "showdown_id": "rockslide",
+    "showdown_name": "Rock Slide",
+    "num": 157,
+    "type": "Rock",
+    "category": "Physical",
+    "pp": 12,
+    "power": 75,
+    "accuracy": 95,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "allAdjacentFoes",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 140
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
   "saltcure": {
     "showdown_id": "saltcure",
     "showdown_name": "Salt Cure",
@@ -1248,6 +1336,38 @@
     "zMove": {
       "boost": {
         "spe": 1
+      }
+    },
+    "maxMove": null
+  },
+  "screech": {
+    "showdown_id": "screech",
+    "showdown_name": "Screech",
+    "num": 103,
+    "type": "Normal",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "allyanim",
+      "bypasssub",
+      "metronome",
+      "mirror",
+      "protect",
+      "reflectable",
+      "sound"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "atk": 1
       }
     },
     "maxMove": null
@@ -1441,6 +1561,35 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "steelwing": {
+    "showdown_id": "steelwing",
+    "showdown_name": "Steel Wing",
+    "num": 211,
+    "type": "Steel",
+    "category": "Physical",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "contact",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 140
+    },
+    "maxMove": {
+      "basePower": 120
     }
   },
   "stormthrow": {
@@ -3687,6 +3836,62 @@
     },
     "maxMove": null
   },
+  "conversion": {
+    "showdown_id": "conversion",
+    "showdown_name": "Conversion",
+    "num": 160,
+    "type": "Normal",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": null,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "self",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "snatch"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "boost": {
+        "atk": 1,
+        "def": 1,
+        "spa": 1,
+        "spd": 1,
+        "spe": 1
+      }
+    },
+    "maxMove": null
+  },
+  "conversion2": {
+    "showdown_id": "conversion2",
+    "showdown_name": "Conversion 2",
+    "num": 176,
+    "type": "Normal",
+    "category": "Status",
+    "pp": 20,
+    "power": null,
+    "accuracy": null,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "bypasssub",
+      "metronome"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "effect": "heal"
+    },
+    "maxMove": null
+  },
   "copycat": {
     "showdown_id": "copycat",
     "showdown_name": "Copycat",
@@ -3969,6 +4174,35 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "crushgrip": {
+    "showdown_id": "crushgrip",
+    "showdown_name": "Crush Grip",
+    "num": 462,
+    "type": "Normal",
+    "category": "Physical",
+    "pp": 8,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "contact",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 190
+    },
+    "maxMove": {
+      "basePower": 140
     }
   },
   "darkestlariat": {
@@ -4260,6 +4494,26 @@
       "basePower": 130
     }
   },
+  "doodle": {
+    "showdown_id": "doodle",
+    "showdown_name": "Doodle",
+    "num": 867,
+    "type": "Normal",
+    "category": "Status",
+    "pp": 12,
+    "power": null,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "adjacentFoe",
+    "multihit": [],
+    "flags": [],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": null,
+    "maxMove": null
+  },
   "doubleedge": {
     "showdown_id": "doubleedge",
     "showdown_name": "Double-Edge",
@@ -4430,6 +4684,33 @@
     },
     "maxMove": {
       "basePower": 130
+    }
+  },
+  "dragonenergy": {
+    "showdown_id": "dragonenergy",
+    "showdown_name": "Dragon Energy",
+    "num": 820,
+    "type": "Dragon",
+    "category": "Special",
+    "pp": 8,
+    "power": 150,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "allAdjacentFoes",
+    "multihit": [],
+    "flags": [
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 200
+    },
+    "maxMove": {
+      "basePower": 150
     }
   },
   "dragonpulse": {
@@ -6157,34 +6438,6 @@
     },
     "maxMove": {
       "basePower": 150
-    }
-  },
-  "frostbreath": {
-    "showdown_id": "frostbreath",
-    "showdown_name": "Frost Breath",
-    "num": 524,
-    "type": "Ice",
-    "category": "Special",
-    "pp": 12,
-    "power": 60,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 120
-    },
-    "maxMove": {
-      "basePower": 110
     }
   },
   "futuresight": {
@@ -8313,6 +8566,34 @@
       "basePower": 130
     }
   },
+  "lusterpurge": {
+    "showdown_id": "lusterpurge",
+    "showdown_name": "Luster Purge",
+    "num": 295,
+    "type": "Psychic",
+    "category": "Special",
+    "pp": 8,
+    "power": 95,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
   "machpunch": {
     "showdown_id": "machpunch",
     "showdown_name": "Mach Punch",
@@ -8396,6 +8677,34 @@
       }
     },
     "maxMove": null
+  },
+  "magmastorm": {
+    "showdown_id": "magmastorm",
+    "showdown_name": "Magma Storm",
+    "num": 463,
+    "type": "Fire",
+    "category": "Special",
+    "pp": 8,
+    "power": 100,
+    "accuracy": 75,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 180
+    },
+    "maxMove": {
+      "basePower": 130
+    }
   },
   "magneticflux": {
     "showdown_id": "magneticflux",
@@ -8625,38 +8934,6 @@
       "basePower": 100
     }
   },
-  "metalsound": {
-    "showdown_id": "metalsound",
-    "showdown_name": "Metal Sound",
-    "num": 319,
-    "type": "Steel",
-    "category": "Status",
-    "pp": 20,
-    "power": null,
-    "accuracy": 85,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "allyanim",
-      "bypasssub",
-      "metronome",
-      "mirror",
-      "protect",
-      "reflectable",
-      "sound"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "boost": {
-        "spa": 1
-      }
-    },
-    "maxMove": null
-  },
   "meteorbeam": {
     "showdown_id": "meteorbeam",
     "showdown_name": "Meteor Beam",
@@ -8767,6 +9044,35 @@
     },
     "maxMove": {
       "basePower": 100
+    }
+  },
+  "mistball": {
+    "showdown_id": "mistball",
+    "showdown_name": "Mist Ball",
+    "num": 296,
+    "type": "Psychic",
+    "category": "Special",
+    "pp": 8,
+    "power": 95,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "bullet",
+      "metronome",
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
     }
   },
   "mistyexplosion": {
@@ -9129,6 +9435,32 @@
     },
     "maxMove": {
       "basePower": 90
+    }
+  },
+  "orderup": {
+    "showdown_id": "orderup",
+    "showdown_name": "Order Up",
+    "num": 856,
+    "type": "Dragon",
+    "category": "Physical",
+    "pp": 12,
+    "power": 80,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 160
+    },
+    "maxMove": {
+      "basePower": 130
     }
   },
   "outrage": {
@@ -10756,34 +11088,6 @@
     },
     "maxMove": null
   },
-  "rockslide": {
-    "showdown_id": "rockslide",
-    "showdown_name": "Rock Slide",
-    "num": 157,
-    "type": "Rock",
-    "category": "Physical",
-    "pp": 12,
-    "power": 75,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "allAdjacentFoes",
-    "multihit": [],
-    "flags": [
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 140
-    },
-    "maxMove": {
-      "basePower": 130
-    }
-  },
   "rocktomb": {
     "showdown_id": "rocktomb",
     "showdown_name": "Rock Tomb",
@@ -11129,38 +11433,6 @@
     "maxMove": {
       "basePower": 120
     }
-  },
-  "screech": {
-    "showdown_id": "screech",
-    "showdown_name": "Screech",
-    "num": 103,
-    "type": "Normal",
-    "category": "Status",
-    "pp": 20,
-    "power": null,
-    "accuracy": 85,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "allyanim",
-      "bypasssub",
-      "metronome",
-      "mirror",
-      "protect",
-      "reflectable",
-      "sound"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "boost": {
-        "atk": 1
-      }
-    },
-    "maxMove": null
   },
   "seedbomb": {
     "showdown_id": "seedbomb",
@@ -12327,35 +12599,6 @@
       "basePower": 140
     }
   },
-  "steelwing": {
-    "showdown_id": "steelwing",
-    "showdown_name": "Steel Wing",
-    "num": 211,
-    "type": "Steel",
-    "category": "Physical",
-    "pp": 20,
-    "power": 70,
-    "accuracy": 90,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "contact",
-      "metronome",
-      "mirror",
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 140
-    },
-    "maxMove": {
-      "basePower": 120
-    }
-  },
   "stickyweb": {
     "showdown_id": "stickyweb",
     "showdown_name": "Sticky Web",
@@ -13400,6 +13643,33 @@
     "isMax": false,
     "zMove": {
       "basePower": 175
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
+  "thundercage": {
+    "showdown_id": "thundercage",
+    "showdown_name": "Thunder Cage",
+    "num": 819,
+    "type": "Electric",
+    "category": "Special",
+    "pp": 16,
+    "power": 80,
+    "accuracy": 90,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "mirror",
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 160
     },
     "maxMove": {
       "basePower": 130
