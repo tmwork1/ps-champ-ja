@@ -1153,6 +1153,32 @@
     "zMove": null,
     "maxMove": null
   },
+  "orderup": {
+    "showdown_id": "orderup",
+    "showdown_name": "Order Up",
+    "num": 856,
+    "type": "Dragon",
+    "category": "Physical",
+    "pp": 12,
+    "power": 80,
+    "accuracy": 100,
+    "priority": 0,
+    "critRatio": 1,
+    "target": "normal",
+    "multihit": [],
+    "flags": [
+      "protect"
+    ],
+    "spreadHit": false,
+    "isZ": false,
+    "isMax": false,
+    "zMove": {
+      "basePower": 160
+    },
+    "maxMove": {
+      "basePower": 130
+    }
+  },
   "powershift": {
     "showdown_id": "powershift",
     "showdown_name": "Power Shift",
@@ -9435,32 +9461,6 @@
     },
     "maxMove": {
       "basePower": 90
-    }
-  },
-  "orderup": {
-    "showdown_id": "orderup",
-    "showdown_name": "Order Up",
-    "num": 856,
-    "type": "Dragon",
-    "category": "Physical",
-    "pp": 12,
-    "power": 80,
-    "accuracy": 100,
-    "priority": 0,
-    "critRatio": 1,
-    "target": "normal",
-    "multihit": [],
-    "flags": [
-      "protect"
-    ],
-    "spreadHit": false,
-    "isZ": false,
-    "isMax": false,
-    "zMove": {
-      "basePower": 160
-    },
-    "maxMove": {
-      "basePower": 130
     }
   },
   "outrage": {

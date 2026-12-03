@@ -7379,6 +7379,49 @@
       "onResidualOrder": 14
     }
   },
+  "orderup": {
+    "name": "Order Up",
+    "id": "orderup",
+    "fullname": "move: Order Up",
+    "effectType": "Move",
+    "exists": true,
+    "num": 856,
+    "gen": 9,
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "type": "Dragon",
+    "target": "normal",
+    "basePower": 80,
+    "accuracy": 100,
+    "critRatio": 1,
+    "baseMoveType": "Dragon",
+    "hasSheerForceBoost": true,
+    "priority": 0,
+    "category": "Physical",
+    "ignoreNegativeOffensive": false,
+    "ignorePositiveDefensive": false,
+    "ignoreOffensive": false,
+    "ignoreDefensive": false,
+    "ignoreImmunity": false,
+    "pp": 10,
+    "noPPBoosts": false,
+    "isZ": false,
+    "isMax": false,
+    "flags": {
+      "protect": 1
+    },
+    "ignoreAbility": false,
+    "spreadHit": false,
+    "forceSTAB": false,
+    "maxMove": {
+      "basePower": 130
+    },
+    "zMove": {
+      "basePower": 160
+    }
+  },
   "originpulse": {
     "name": "Origin Pulse",
     "id": "originpulse",
@@ -33439,49 +33482,6 @@
       "basePower": 120
     },
     "contestType": "Beautiful"
-  },
-  "orderup": {
-    "name": "Order Up",
-    "id": "orderup",
-    "fullname": "move: Order Up",
-    "effectType": "Move",
-    "exists": true,
-    "num": 856,
-    "gen": 9,
-    "isNonstandard": null,
-    "noCopy": false,
-    "affectsFainted": false,
-    "sourceEffect": "",
-    "type": "Dragon",
-    "target": "normal",
-    "basePower": 80,
-    "accuracy": 100,
-    "critRatio": 1,
-    "baseMoveType": "Dragon",
-    "hasSheerForceBoost": true,
-    "priority": 0,
-    "category": "Physical",
-    "ignoreNegativeOffensive": false,
-    "ignorePositiveDefensive": false,
-    "ignoreOffensive": false,
-    "ignoreDefensive": false,
-    "ignoreImmunity": false,
-    "pp": 10,
-    "noPPBoosts": false,
-    "isZ": false,
-    "isMax": false,
-    "flags": {
-      "protect": 1
-    },
-    "ignoreAbility": false,
-    "spreadHit": false,
-    "forceSTAB": false,
-    "maxMove": {
-      "basePower": 130
-    },
-    "zMove": {
-      "basePower": 160
-    }
   },
   "outrage": {
     "name": "Outrage",
