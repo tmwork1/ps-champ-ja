@@ -104,6 +104,15 @@ const ABILITY_SLOT_ORDER = ['0', '1', 'H', 'S'];
 // baseForme(例: "Baile"/"Solo")という固有名を持つが、それ以外は基本フォルムの固有名を持たない。
 // displayNameは差分フォルム・baseFormeを持つ基本フォルムを "種族名(フォルム名)" 形式に統一し、
 // それ以外(baseForme・forme共に無い基本フォルム)は無印のままにする。
+// PSのメガシャリタツは forme が "Curly-Mega"(姿違い)だが、メガシンカ後は同一個体に収束するため
+// 他のメガ種族と同じ "Mega" に正規化する(name/idは変えない)。
+// メガニャオニクスの "M-Mega"/"F-Mega" は習得技が性別で異なるため区別を残す。
+const MEGA_FORME_ALIASES = new Set(['Curly-Mega']);
+function normalizeMegaForme(species) {
+	if (MEGA_FORME_ALIASES.has(species.forme)) return { ...species, forme: 'Mega' };
+	return species;
+}
+
 function buildDisplayName(species) {
 	if (species.forme) return `${species.baseSpecies}(${species.forme})`;
 	if (species.baseForme) return `${species.baseSpecies}(${species.baseForme})`;
@@ -117,8 +126,9 @@ function buildDisplayName(species) {
 // 和名をキーにするのと揃えるため)。
 function buildPokedex() {
 	const pokedex = {};
-	for (const species of Object.values(rawPokedex)) {
-		if (EXCLUDED_SPECIES_TAGS.has(species.isNonstandard)) continue;
+	for (const rawSpecies of Object.values(rawPokedex)) {
+		if (EXCLUDED_SPECIES_TAGS.has(rawSpecies.isNonstandard)) continue;
+		const species = normalizeMegaForme(rawSpecies);
 
 		pokedex[species.name] = {
 			showdown_id: species.id,
